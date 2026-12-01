@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>820_241 Register</title>
+</head>
+<body>
+    <h1>820_241</h1>
+    <p>ระบบสมัครสมาชิก 820_241 Account</p>
+
+    <form method="post">
+        <fieldset>
+            <legend>Register</legend>
+
+            <table cellspacing="10">
+
+                <!-- ชื่อและนามสกุล -->
+                <tr>
+                    <td>
+                        <label for="firstname">First Name *</label><br>
+                        <input type="text" id="firstname" name="firstname" required>
+                    </td>
+
+                    <td>
+                        <label for="lastname">Last Name *</label><br>
+                        <input type="text" id="lastname" name="lastname" required>
+                    </td>
+                </tr>
+
+                <!-- อีเมลและเบอร์โทรศัพท์ -->
+                <tr>
+                    <td>
+                        <label for="email">Email Address *</label><br>
+                        <input type="email" id="email" name="email" required>
+                    </td>
+
+                    <td>
+                        <label for="phone">Mobile phone number *</label><br>
+                        <input type="tel" id="phone" name="phone" required>
+                    </td>
+                </tr>
+
+                <!-- เพศและวันเกิด -->
+                <tr>
+                    <td>
+                        <label for="gender">Sex *</label><br>
+                        <select id="gender" name="gender" required>
+                            <option value="">-- Select Gender --</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </td>
+
+                    <td>
+                        <label for="birthdate">Date of Birth *</label><br>
+                        <input type="date" id="birthdate" name="birthdate" required>
+                    </td>
+                </tr>
+
+                <!-- รหัสผ่าน -->
+                <tr>
+                    <td>
+                        <label for="password">Password *</label><br>
+                        <input type="password" id="password"
+                            name="password" minlength="8" required>
+                    </td>
+
+                    <td>
+                        <label for="confirm">Confirm Password *</label><br>
+                        <input type="password" id="confirm"
+                            name="confirm" minlength="8" required>
+                    </td>
+                </tr>
+
+                <!-- คำอธิบายรหัสผ่าน -->
+                <tr>
+                    <td colspan="2">
+                        <i>Password must contain at least 8 characters.</i>
+                    </td>
+                </tr>
+
+                <!-- ภาษาและประเทศ -->
+                <tr>
+                    <td>
+                        <label for="language">Preferred Language For Communication</label><br>
+                        <select id="language" name="language">
+                            <option value="">-- Select Language --</option>
+                            <option value="en">English</option>
+                            <option value="th">Thai</option>
+                            <option value="jp">Japanese</option>
+                        </select>
+                    </td>
+
+                    <td>
+                        <label for="country">Country of Birth *</label><br>
+                        <select id="country" name="country" required>
+                            <option value="">-- Select Country --</option>
+                            <option value="th">Thailand</option>
+                            <option value="us">United States</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="jp">Japan</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <!-- เลือก Yes หรือ No -->
+                <tr>
+                    <td colspan="2">
+                        <label>Do You belong to any Jamaat/Center?</label>
+
+                        <input type="radio" id="yes" name="center" value="yes">
+                        <label for="yes">Yes</label>
+
+                        <input type="radio" id="no" name="center" value="no">
+                        <label for="no">No</label>
+                    </td>
+                </tr>
+
+                <!-- เลือก Center -->
+                <tr>
+                    <td colspan="2">
+                        <label for="centername">Jamaat/Center Name</label><br>
+                        <select id="centername" name="centername">
+                            <option value="">-- Select Center --</option>
+                            <option value="center1">Center 1</option>
+                            <option value="center2">Center 2</option>
+                            <option value="center3">Center 3</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <!-- ยอมรับเงื่อนไข -->
+                <tr>
+                    <td colspan="2">
+                        <input type="checkbox" id="accept" name="accept" required>
+                        <label for="accept">
+                            I agree to the
+                            <a href="#">Terms and Conditions</a>
+                            and
+                            <a href="#">Privacy Policy</a>
+                        </label>
+                    </td>
+                </tr>
+
+                <!-- ปุ่มสมัครสมาชิกและรีเซ้ดข้อมูล -->
+                <tr>
+                    <td colspan="2" align="right">
+                        <button type="submit">Register</button>
+                        <button type="reset">Reset</button>
+                    </td>
+                </tr>
+
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>
